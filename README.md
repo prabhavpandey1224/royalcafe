@@ -14,3 +14,4 @@ Royal Cafe Website Landing Page
 
 📸 Preview
 (https://github.com/prabhavpandey1224/royalcafe/blob/main/Screenshot%202026-12-28%20140711.png)
+(https://github.com/prabhavpandey1224/royalcafe/blob/main/Screenshot%202026-12-28%20140914.png)
